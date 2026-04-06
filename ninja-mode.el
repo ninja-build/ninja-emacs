@@ -38,10 +38,10 @@
 
 (defvar ninja-keywords
   `((,ninja-keywords-re . font-lock-keyword-face)
-    ("^[[:space:]]*\\([[:alnum:]_]+\\)[[:space:]]*=" 1 font-lock-variable-name-face)
+    ("^[[:space:]]*\\([[:alnum:]_-]+\\)[[:space:]]*=" 1 font-lock-variable-name-face)
     ;; Variable expansion.
-    ("$[[:alnum:]_]+" . font-lock-variable-name-face)
-    ("${[[:alnum:]._]+}" . font-lock-variable-name-face)
+    ("$[[:alnum:]_-]+" . font-lock-variable-name-face)
+    ("${[[:alnum:]._-]+}" . font-lock-variable-name-face)
     ;; Rule names
     ("rule +\\([[:alnum:]_.-]+\\)" 1 font-lock-function-name-face)
     ;; Build Statement - highlight the rule used,
